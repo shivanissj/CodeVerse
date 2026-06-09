@@ -1,0 +1,232 @@
+/* ===========================
+   Base Layout
+=========================== */
+.user-test-page {
+  width: 500px;                     /* ✅ Same width as .dashboard-card */
+  max-width: 90vw;                  /* Responsive for smaller screens */
+  margin: 40px auto;                /* Centers horizontally */
+  padding: 2rem 2.5rem;             /* Matches dashboard padding */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);  /* ✅ Same as dashboard */
+  box-sizing: border-box;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* ===========================
+   Test Header (Title + Description)
+=========================== */
+.test-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.test-header h2 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.test-header p {
+  color: #555;
+  font-size: 1rem;
+  margin: 0 auto 1rem auto;
+  max-width: 90%;
+  text-align: justify;  /* ✅ Neatly aligns description text */
+}
+
+.test-header .meta {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.test-header .timer {
+  font-weight: bold;
+}
+
+.test-header .timer.urgent {
+  color: red;
+}
+
+/* ===========================
+   Question Section
+=========================== */
+.questions-ol {
+  list-style-position: inside;
+  padding-left: 0;
+}
+
+.question-item {
+  margin-bottom: 25px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  box-sizing: border-box;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.question-item .q-top {
+  margin-bottom: 10px;
+}
+
+.q-text {
+  margin-left: 5px;
+}
+
+.marks {
+  margin-left: 10px;
+  font-style: italic;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+/* ===========================
+   Inputs / Options
+=========================== */
+.options {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.option-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.option-row input {
+  cursor: pointer;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 6px 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+  background-color: #fff;
+  color: #000;
+}
+
+/* ===========================
+   Coding / Output Section
+=========================== */
+.coding-block {
+  margin-top: 10px;
+}
+
+.coding-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.coding-meta label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.coding-meta select {
+  padding: 4px;
+  font-size: 0.9rem;
+}
+
+.coding-meta button {
+  padding: 5px 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.coding-meta button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.stdin {
+  margin-top: 8px;
+}
+
+.stdin input {
+  width: 100%;
+  padding: 4px 6px;
+  font-size: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.run-output {
+  margin-top: 8px;
+}
+
+.output-box {
+  background: #f4f4f4;
+  padding: 8px;
+  border-radius: 5px;
+  font-family: monospace;
+  font-size: 0.9rem;
+  max-height: 200px;
+  overflow: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+  box-sizing: border-box;
+}
+
+.output-box .err {
+  color: red;
+}
+
+/* ===========================
+   Submit Section
+=========================== */
+.submit-area {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.submit-area button {
+  padding: 8px 16px;
+  border: none;
+  background: #28a745;
+  color: white;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-area button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+.submitted-note {
+  font-style: italic;
+  color: #555;
+}

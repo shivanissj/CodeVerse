@@ -1,0 +1,253 @@
+/* Body & Background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(to bottom, #0056d2 40%, #eef4ff 100%);
+  height:100%;
+  width: 100%;
+  color: #111827;
+  display: flex;
+  justify-content: center;
+}
+
+/* Container */
+.test-creator {
+  width: 900px;
+  max-width: 750px;
+  margin: 60px 0; /* top & bottom gap */
+  padding: 30px 32px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Headings */
+.test-creator h2 {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.test-creator h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 6px;
+  margin-top: 30px;
+}
+
+/* Labels */
+.test-creator label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: 500;
+  font-size: 14px;
+  color: #111827;
+}
+
+/* Inputs & Textareas */
+.test-creator input,
+.test-creator textarea,
+.test-creator select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  background: #ffffff;
+  color: #111827;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.test-creator input:focus,
+.test-creator textarea:focus,
+.test-creator select:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+  outline: none;
+}
+
+/* Buttons */
+.test-creator button {
+  background: #4f46e5;
+  color: #ffffff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.test-creator button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+.test-creator button:active {
+  transform: translateY(1px);
+}
+
+/* Option Row (MCQs) */
+.option-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: green;
+  margin-bottom: 10px;
+}
+
+.option-row input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.option-row input[type="radio"],
+.option-row input[type="checkbox"] {
+  width: auto;
+  cursor: pointer;
+}
+
+/* Test Preview */
+.test-preview {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8faff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.preview-header {
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.preview-header h2 {
+  margin: 0;
+  color: #1f2937; /* darker for visibility */
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.preview-header .desc {
+  color: #555;
+  margin: 5px 0;
+  font-size: 14px;
+}
+.options-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px; /* small gap between options */
+  margin-top: 5px;
+}
+
+.option-bullet {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.option-bullet.correct {
+  color: green; /* correct = green */
+}
+
+.option-bullet.wrong {
+  color: red; /* wrong = red */
+}
+
+
+.preview-header .duration {
+  font-weight: bold;
+  color: #444;
+  font-size: 14px;
+}
+
+/* Question List */
+.question-list {
+  list-style: decimal;
+  padding-left: 20px;
+}
+
+.question-item {
+  margin-bottom: 20px;
+  padding: 12px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+}
+
+.question-text {
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.options {
+  list-style: none;
+  padding-left: 0;
+}
+
+.options li {
+  margin: 5px 0;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.coding-block textarea,
+.question-item textarea,
+.question-item input[type="text"] {
+  width: 100%;
+  min-height: 60px;
+  margin-top: 8px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: monospace;
+  background: #fdfdfd;
+}
+
+.expected {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #04db08;
+}
+
+/* Test Link Box */
+.test-link-box {
+  margin-top: 15px;
+  padding: 12px;
+  background: #f8faff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.test-link-box label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.test-link-box input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fdfdfd;
+  font-family: monospace;
+  margin-bottom: 8px;
+}
+
+
